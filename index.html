@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hỗ trợ / Support — Tra Cứu SLĐN</title>
+  <style>
+    :root {
+      --primary: #0066CC;
+      --primary-dark: #004E9E;
+      --primary-soft: #EBF4FF;
+      --bg: #F5F7FA;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(0, 102, 204, 0.18);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: 0.3px;
+    }
+    header h1 {
+      font-size: 28px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    header p {
+      opacity: 0.92;
+      font-size: 15px;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-tabs a, .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      transition: background 0.15s ease;
+    }
+    .nav-tabs a.active, .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--primary-dark);
+      border-color: #FFFFFF;
+    }
+    .nav-tabs a:hover, .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+    .nav-tabs a.active:hover, .lang-btn.active:hover {
+      background: #FFFFFF;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    h2 {
+      font-size: 18px;
+      color: var(--primary-dark);
+      margin-bottom: 12px;
+    }
+    h3 {
+      font-size: 15px;
+      color: var(--text);
+      margin: 14px 0 6px;
+    }
+    p + p { margin-top: 10px; }
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    li { margin-bottom: 6px; }
+    .info-note {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 16px;
+      margin-top: 12px;
+      font-size: 14px;
+    }
+    .contact-box {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-top: 10px;
+    }
+    .contact-box a {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .contact-box a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      header { padding: 24px 20px; }
+      header h1 { font-size: 22px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">App Support • com.atv.tracuusldn</div>
+      <h1>Tra Cứu SLĐN</h1>
+      <p data-vi>Trung tâm hỗ trợ người dùng ứng dụng Tra Cứu Sản Lượng Điện Năng</p>
+      <p data-en class="hidden">User Support Center for Tra Cứu SLĐN (Electricity Consumption &amp; Billing Portal)</p>
+      <div class="nav-tabs">
+        <a href="./index.html" class="active">Hỗ trợ / Support</a>
+        <a href="./privacy.html">Chính sách bảo mật / Privacy Policy</a>
+        <button type="button" class="lang-btn active" id="btn-all" onclick="setLang('all')">VN + EN</button>
+        <button type="button" class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- VIETNAMESE SECTION -->
+    <section id="sec-vi">
+      <div class="card">
+        <h2>Giới thiệu ứng dụng (Tiếng Việt)</h2>
+        <p><strong>Tra Cứu SLĐN</strong> giúp khách hàng và đơn vị quản lý theo dõi sản lượng điện tiêu thụ, chỉ số điểm đo và thông tin hóa đơn nhanh chóng trên thiết bị di động:</p>
+        <ul>
+          <li>Tra cứu sản lượng điện năng theo ngày, tháng, năm và biểu đồ so sánh trực quan.</li>
+          <li>Xem chi tiết chỉ số điểm đo, kỳ hóa đơn, lịch sử thanh toán và tài liệu PDF hóa đơn.</li>
+          <li>Nhận thông báo đẩy tức thì khi có hóa đơn mới, nhắc thanh toán hoặc thông báo vận hành.</li>
+        </ul>
+        <div class="info-note">
+          <strong>Lưu ý về tài khoản đăng nhập:</strong> Tài khoản sử dụng được cấp trực tiếp cho khách hàng và đối tác hiện hữu của đơn vị quản lý (không hỗ trợ tự đăng ký tài khoản công khai trên ứng dụng).
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Câu hỏi thường gặp (FAQ)</h2>
+        <h3>1. Tôi chưa có tài khoản hoặc quên mật khẩu đăng nhập?</h3>
+        <p>Vui lòng liên hệ bộ phận quản lý hợp đồng hoặc gửi email kèm mã khách hàng / tên đơn vị về địa chỉ hỗ trợ bên dưới để được cấp mới hoặc đặt lại mật khẩu.</p>
+
+        <h3>2. Tôi không nhận được thông báo đẩy trên điện thoại?</h3>
+        <p>Trên iPhone, hãy vào <strong>Cài đặt → Tra Cứu SLĐN → Thông báo</strong> và bật <strong>Cho phép thông báo</strong>. Sau đó mở lại ứng dụng và kiểm tra mục <strong>Cài đặt thông báo</strong> bên trong app.</p>
+
+        <h3>3. Ứng dụng báo lỗi kết nối hoặc không tải được dữ liệu?</h3>
+        <p>Vui lòng kiểm tra kết nối Wi-Fi / 4G trên thiết bị và thử đăng xuất rồi đăng nhập lại. Nếu vẫn gặp sự cố, hãy gửi ảnh chụp màn hình lỗi qua email hỗ trợ.</p>
+      </div>
+
+      <div class="card">
+        <h2>Liên hệ hỗ trợ kỹ thuật</h2>
+        <p>Nếu cần trợ giúp về tài khoản, dữ liệu đo đếm hoặc lỗi ứng dụng, vui lòng liên hệ:</p>
+        <div class="contact-box">
+          <div><strong>Email hỗ trợ:</strong> <a href="mailto:appatvplus@gmail.com">appatvplus@gmail.com</a></div>
+          <div class="meta">Thời gian phản hồi dự kiến: Trong giờ hành chính (Thứ 2 – Thứ 6, GMT+7).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ENGLISH SECTION -->
+    <section id="sec-en">
+      <div class="card">
+        <h2>About the App (English)</h2>
+        <p><strong>Tra Cứu SLĐN</strong> enables electricity customers and authorized enterprise partners to monitor power consumption and billing information securely on mobile devices:</p>
+        <ul>
+          <li>View daily, monthly, and yearly electricity consumption with visual charts.</li>
+          <li>Inspect meter reading details, billing periods, payment history, and PDF invoices.</li>
+          <li>Receive push notifications for new invoices, payment reminders, and system updates.</li>
+        </ul>
+        <div class="info-note">
+          <strong>Account Provisioning:</strong> User accounts are provisioned directly by our company for existing customers and partners. Public self-registration is not available inside the app.
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Frequently Asked Questions</h2>
+        <h3>1. How do I get an account or reset my password?</h3>
+        <p>Please contact your account administrator or email our support team with your customer code or organization name to request access or a password reset.</p>
+
+        <h3>2. Why am I not receiving push notifications on iOS?</h3>
+        <p>Open iPhone <strong>Settings → Tra Cứu SLĐN → Notifications</strong> and ensure <strong>Allow Notifications</strong> is enabled, then open the app once so your device token refreshes.</p>
+
+        <h3>3. Data is not loading or connection error occurs</h3>
+        <p>Please verify your internet connection (Wi-Fi or cellular data), sign out, and sign back in. If the issue persists, send a screenshot and your username to our support email.</p>
+      </div>
+
+      <div class="card">
+        <h2>Technical Support Contact</h2>
+        <p>For account assistance, bug reports, or data inquiries, please reach out to us:</p>
+        <div class="contact-box">
+          <div><strong>Support Email:</strong> <a href="mailto:appatvplus@gmail.com">appatvplus@gmail.com</a></div>
+          <div class="meta">Bundle ID: <code>com.atv.tracuusldn</code> • Business hours: Mon – Fri (GMT+7).</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Tra Cứu SLĐN • <a href="./privacy.html">Chính sách bảo mật / Privacy Policy</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(mode) {
+      var vi = document.getElementById('sec-vi');
+      var en = document.getElementById('sec-en');
+      var hVi = document.querySelector('header [data-vi]');
+      var hEn = document.querySelector('header [data-en]');
+      ['btn-all', 'btn-vi', 'btn-en'].forEach(function (id) {
+        document.getElementById(id).classList.remove('active');
+      });
+      document.getElementById('btn-' + mode).classList.add('active');
+      if (mode === 'vi') {
+        vi.classList.remove('hidden'); en.classList.add('hidden');
+        hVi.classList.remove('hidden'); hEn.classList.add('hidden');
+      } else if (mode === 'en') {
+        vi.classList.add('hidden'); en.classList.remove('hidden');
+        hVi.classList.add('hidden'); hEn.classList.remove('hidden');
+      } else {
+        vi.classList.remove('hidden'); en.classList.remove('hidden');
+        hVi.classList.remove('hidden'); hEn.classList.add('hidden');
+      }
+    }
+  </script>
+</body>
+</html>

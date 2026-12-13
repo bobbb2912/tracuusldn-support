@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chính sách bảo mật / Privacy Policy — Tra Cứu SLĐN</title>
+  <style>
+    :root {
+      --primary: #0066CC;
+      --primary-dark: #004E9E;
+      --primary-soft: #EBF4FF;
+      --bg: #F5F7FA;
+      --card: #FFFFFF;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #FFFFFF;
+      border-radius: 16px;
+      padding: 32px 28px;
+      margin-bottom: 24px;
+      box-shadow: 0 8px 24px rgba(0, 102, 204, 0.18);
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      margin-bottom: 12px;
+      letter-spacing: 0.3px;
+    }
+    header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    header p {
+      opacity: 0.92;
+      font-size: 14px;
+    }
+    .nav-tabs {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+      flex-wrap: wrap;
+    }
+    .nav-tabs a, .lang-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      transition: background 0.15s ease;
+    }
+    .nav-tabs a.active, .lang-btn.active {
+      background: #FFFFFF;
+      color: var(--primary-dark);
+      border-color: #FFFFFF;
+    }
+    .nav-tabs a:hover, .lang-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+    .nav-tabs a.active:hover, .lang-btn.active:hover {
+      background: #FFFFFF;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+    }
+    h2 {
+      font-size: 18px;
+      color: var(--primary-dark);
+      margin-bottom: 10px;
+    }
+    p + p { margin-top: 10px; }
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+    li { margin-bottom: 6px; }
+    a.link {
+      color: var(--primary);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a.link:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    footer a:hover { text-decoration: underline; }
+    .hidden { display: none; }
+    @media (max-width: 600px) {
+      header { padding: 24px 20px; }
+      header h1 { font-size: 22px; }
+      .card { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="badge">Privacy Policy • Effective 12/2026</div>
+      <h1>Chính sách bảo mật / Privacy Policy</h1>
+      <p>Ứng dụng Tra Cứu SLĐN (com.atv.tracuusldn)</p>
+      <div class="nav-tabs">
+        <a href="./index.html">Hỗ trợ / Support</a>
+        <a href="./privacy.html" class="active">Chính sách bảo mật / Privacy Policy</a>
+        <button type="button" class="lang-btn active" id="btn-all" onclick="setLang('all')">VN + EN</button>
+        <button type="button" class="lang-btn" id="btn-vi" onclick="setLang('vi')">Tiếng Việt</button>
+        <button type="button" class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+      </div>
+    </header>
+
+    <!-- VIETNAMESE -->
+    <section id="sec-vi">
+      <div class="card">
+        <h2>1. Thông tin chúng tôi thu thập (Tiếng Việt)</h2>
+        <p>Ứng dụng <strong>Tra Cứu SLĐN</strong> chỉ thu thập và xử lý các thông tin tối thiểu cần thiết để cung cấp dịch vụ tra cứu sản lượng điện năng và hóa đơn:</p>
+        <ul>
+          <li><strong>Thông tin tài khoản:</strong> Tên đăng nhập / mã người dùng (User ID) do đơn vị quản lý cấp để xác thực quyền truy cập dữ liệu đo đếm và hóa đơn.</li>
+          <li><strong>Mã định danh thiết bị &amp; thông báo đẩy:</strong> Device ID và mã token thông báo đẩy (Firebase Cloud Messaging / APNs) nhằm gửi thông báo hóa đơn mới, nhắc thanh toán và thông báo hệ thống.</li>
+          <li><strong>Xác thực sinh trắc học (Face ID / Touch ID):</strong> Nếu bạn bật tính năng đăng nhập nhanh, quá trình xác thực diễn ra hoàn toàn cục bộ trên thiết bị thông qua hệ điều hành; ứng dụng không thu thập, không truyền tải và không lưu trữ dữ liệu sinh trắc học.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. Mục đích sử dụng thông tin</h2>
+        <ul>
+          <li>Xác thực tài khoản và hiển thị dữ liệu sản lượng điện năng, chỉ số công tơ, hóa đơn đúng theo phân quyền của bạn.</li>
+          <li>Gửi thông báo đẩy liên quan đến vận hành và hóa đơn khi thiết bị cho phép.</li>
+          <li>Duy trì phiên đăng nhập an toàn và hỗ trợ khắc phục sự cố kỹ thuật khi có yêu cầu từ người dùng.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Chia sẻ dữ liệu &amp; Không theo dõi (No Tracking)</h2>
+        <ul>
+          <li>Chúng tôi <strong>không bán, không cho thuê</strong> và không chia sẻ dữ liệu cá nhân cho bên thứ ba phục vụ quảng cáo hoặc tiếp thị.</li>
+          <li>Ứng dụng <strong>không theo dõi</strong> hoạt động của bạn trên các ứng dụng hay website khác.</li>
+          <li>Ứng dụng sử dụng dịch vụ <strong>Firebase Cloud Messaging (Google)</strong> và <strong>Apple Push Notification service (APNs)</strong> chỉ để truyền tải thông báo đẩy đến thiết bị của bạn.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Lưu trữ, bảo mật &amp; Yêu cầu xóa dữ liệu</h2>
+        <p>Thông tin phiên đăng nhập và mã thiết bị được lưu trữ bằng cơ chế bảo mật của hệ điều hành (iOS Keychain / SecureStore). Khi bạn đăng xuất khỏi ứng dụng, token nhận thông báo của thiết bị sẽ được hủy kích hoạt trên máy chủ.</p>
+        <p>Bạn có thể yêu cầu hỗ trợ kiểm tra hoặc xóa dữ liệu liên quan đến tài khoản bằng cách gửi email tới: <a class="link" href="mailto:appatvplus@gmail.com">appatvplus@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="sec-en">
+      <div class="card">
+        <h2>1. Information We Collect (English)</h2>
+        <p><strong>Tra Cứu SLĐN</strong> collects only the minimum information required to provide electricity consumption and billing lookup functionality:</p>
+        <ul>
+          <li><strong>Account Information:</strong> Username / User ID provisioned by your organization to authenticate access to meter readings and invoices.</li>
+          <li><strong>Device Identifier &amp; Push Tokens:</strong> A device identifier and push notification token (Firebase Cloud Messaging / APNs) used solely to deliver invoice alerts, payment reminders, and system notices.</li>
+          <li><strong>Biometric Authentication (Face ID / Touch ID):</strong> When enabled by the user, biometric verification is handled strictly on-device by the operating system. The app never accesses, transmits, or stores biometric data.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>2. How We Use Information</h2>
+        <ul>
+          <li>To authenticate your account and display authorized electricity consumption, meter readings, and invoice records.</li>
+          <li>To deliver relevant push notifications when notification permission is granted.</li>
+          <li>To maintain secure sessions and provide technical support upon request.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Data Sharing &amp; No Tracking</h2>
+        <ul>
+          <li>We <strong>do not sell, rent, or trade</strong> your personal data to third parties for advertising or marketing purposes.</li>
+          <li>The app <strong>does not track</strong> users across third-party apps or websites.</li>
+          <li>We use <strong>Firebase Cloud Messaging (Google)</strong> and <strong>Apple Push Notification service (APNs)</strong> strictly for push notification delivery.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Data Security, Retention &amp; Deletion</h2>
+        <p>Session credentials and device identifiers are stored using platform secure storage (iOS Keychain / SecureStore). Signing out deactivates the device's push notification token on our server.</p>
+        <p>To request data access, correction, or account/token deletion, please contact us at: <a class="link" href="mailto:appatvplus@gmail.com">appatvplus@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Tra Cứu SLĐN • <a href="./index.html">Trang hỗ trợ / Support Page</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(mode) {
+      var vi = document.getElementById('sec-vi');
+      var en = document.getElementById('sec-en');
+      ['btn-all', 'btn-vi', 'btn-en'].forEach(function (id) {
+        document.getElementById(id).classList.remove('active');
+      });
+      document.getElementById('btn-' + mode).classList.add('active');
+      if (mode === 'vi') {
+        vi.classList.remove('hidden'); en.classList.add('hidden');
+      } else if (mode === 'en') {
+        vi.classList.add('hidden'); en.classList.remove('hidden');
+      } else {
+        vi.classList.remove('hidden'); en.classList.remove('hidden');
+      }
+    }
+  </script>
+</body>
+</html>
